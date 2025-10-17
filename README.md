@@ -28,10 +28,10 @@ docker run --name myboot-svc -d -p 8080:8080 --net msanet --net-alias=myboot-svc
 -e DB_DATABASE='boot_db' \
 -e DB_USERNAME='boot' \
 -e DB_PASSWORD='boot' \
-myuser/springbootreactjs:0.1
+hyungeun0313/springbootreactjs:0.1
 ```
 
 * Reactjs Run 하기
 ```
-docker run --name react-svc -d -p 80:80 --net msanet --net-alias=react-svc myuser/springbootreactjs:client0.1
+docker run --name react-svc -d -p 80:80 --net msanet --net-alias=react-svc hyungeun0313/springbootreactjs:client0.1
 ```
